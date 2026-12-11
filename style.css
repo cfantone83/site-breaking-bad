@@ -1,0 +1,110 @@
+body {
+  min-height: 100vh;
+}
+
+main {
+  padding-top: 1rem;
+  padding-bottom: 2.5rem;
+}
+
+section + section {
+  margin-top: 2rem;
+}
+
+.img-affiche {
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border-radius: 0.75rem;
+}
+
+main ul {
+  padding-left: 1.25rem;
+  margin-bottom: 0;
+}
+
+main li {
+  margin-bottom: 0.35rem;
+  line-height: 1.5;
+}
+
+main li:last-child {
+  margin-bottom: 0;
+}
+
+.carousel {
+  max-width: 960px;
+  margin: 0 auto;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  object-position: center 60%;
+  background-color: var(--bs-tertiary-bg);
+}
+
+.card {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.25);
+}
+
+.card-img-top,
+.img-perso {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  object-position: center;
+  background-color: #16181b;
+  padding: 6px;
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.card-body p {
+  font-size: 0.95rem;
+  line-height: 1.45;
+  margin-bottom: 0.45rem;
+}
+
+.card-body p:last-child {
+  margin-bottom: 0;
+}
+
+footer {
+  border-top: 1px solid var(--bs-border-color);
+}
+
+footer p {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .img-affiche {
+    max-width: 220px;
+  }
+
+  .carousel-item img {
+    height: 230px;
+    object-position: center 60%;
+  }
+
+  .card-img-top,
+  .img-perso {
+    height: 240px;
+  }
+}
